@@ -1,14 +1,23 @@
-# Maiden Cops · R36S y R36S Max
+<h1 align="center">Maiden Cops</h1>
+<p align="center"><strong>Port por Dani · R36S y R36S Max</strong><br>PC · v2.1 · ≈ 57,5 FPS estimados</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/maiden-cops-r36s/releases/tag/r36s-2026-12-28"><img src="portada.webp" width="620" alt="Dani · Maiden Kops · R36S Port"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/maiden-cops-r36s/releases/download/r36s-2026-12-28/maiden-cops-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#ayuda">Ayuda</a> · <a href="https://github.com/Riosporteador124/maiden-cops-r36s/releases/tag/r36s-2026-12-28">Ver release</a></p>
 
-![Dani · Maiden Kops · R36S Port](portada.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**[Descargar maiden-cops-r36s.zip · v2.1 · 151,5 MiB](https://github.com/Riosporteador124/maiden-cops-r36s/releases/download/r36s-2026-12-28/maiden-cops-r36s.zip)** · [SHA-256](SHA256SUMS.txt) · [Lanzamientos](https://github.com/Riosporteador124/maiden-cops-r36s/releases)
+ZIP · 151,5 MiB · [SHA-256](SHA256SUMS.txt)
 
-**[Comprar Maiden Cops en Steam](https://store.steampowered.com/app/2012670/)** · Necesitas los archivos de tu propia copia de Windows. Comprueba la versión antes de instalar. El adaptador se distribuye sin el juego comercial.
+**[Comprar Maiden Cops en Steam](https://store.steampowered.com/app/2012670/)** · Necesitas los archivos de tu propia copia de Windows. Comprueba la versión antes de instalar. El port se distribuye sin el juego comercial.
 
 > **Guarda los originales fuera de `gamedata/` y respalda tus partidas.** Tanto en Windows como en consola, el preparador elimina las copias utilizadas después de verificar la instalación. Si falla o se cancela, conserva los archivos para reanudar. Consulta `reports/source-cleanup.json` en la carpeta del port.
 
-[Instalación](#instalación) · [Controles](#controles) · [Rendimiento](#rendimiento) · [Ayuda](#ayuda) · [Código](src/) · [Licencias](#licencias)
+[Rendimiento](#rendimiento) · [Código](src/) · [Licencias](#licencias)
 
 | Requisito | Detalle |
 |---|---|
@@ -49,7 +58,7 @@ La primera preparación obtiene los componentes oficiales por Internet. Para hac
 
 La revisión v2.1 adapta la imagen al panel sin estirarla verticalmente. Convierte las texturas a ASTC 4×4 y prepara el audio de FMOD en Vorbis. La caché de audio permite reutilizar los efectos durante el combate.
 
-La ficha del adaptador recoge estas mediciones en **R36S Max con dArkOS4Clone**. El arranque hasta el título tardó entre 23,7 y 29,1 segundos.
+La ficha del port recoge estas mediciones en **R36S Max con dArkOS4Clone**. El arranque hasta el título tardó entre 23,7 y 29,1 segundos.
 
 | Escena | FPS medidos |
 |---|---|
@@ -66,11 +75,11 @@ Quedan pendientes la preparación completa desde cero en esta entrega, la R36S e
 - **Regreso al menú** · Antes de reabrir, guarda `log.txt` y `reports/ports.log` si existen. [Informa del fallo](https://github.com/Riosporteador124/maiden-cops-r36s/issues) con modelo, firmware y pasos para reproducirlo. Omite datos personales y archivos comerciales.
 - **Actualización** · Cierra el juego y respalda toda la carpeta `maidencops-pc/saves/`. Conserva esa carpeta al actualizar.
 
-## Código del adaptador
+## Código del port
 
 [Lanzador](src/Maiden%20Cops.sh) · [Preparador](src/maidencops-pc/preparar.py) · [Limpieza](src/maidencops-pc/cleanup_sources.py) · [PortCompat](src/maidencops-pc/compat/portcompat.sh)
 
-En [src/](src/) se pueden consultar los scripts y una selección de fuentes. Para jugar descarga el ZIP del adaptador en Releases, que incluye los binarios y las bibliotecas.
+En [src/](src/) se pueden consultar los scripts y una selección de fuentes. Para jugar descarga el ZIP del port en Releases, que incluye los binarios y las bibliotecas.
 
 ## Contribuidores
 
