@@ -58,15 +58,9 @@ La primera preparación obtiene los componentes oficiales por Internet. Para hac
 
 La revisión v2.1 adapta la imagen al panel sin estirarla verticalmente. Convierte las texturas a ASTC 4×4 y prepara el audio de FMOD en Vorbis. La caché de audio permite reutilizar los efectos durante el combate.
 
-La ficha del port recoge estas mediciones en **R36S Max con dArkOS4Clone**. El arranque hasta el título tardó entre 23,7 y 29,1 segundos.
+**≈ 57,5 FPS estimados** en R36S Max con dArkOS4Clone. El arranque hasta el título tardó entre 23,7 y 29,1 segundos.
 
-| Escena | FPS medidos |
-|---|---|
-| Menús y selección de personaje | 59,5–60,0 |
-| Sala de entrenamiento | 59,3–60,4 |
-| Maiden Main Street · combate de 32 segundos | 55,2–60,1 |
-
-Quedan pendientes la preparación completa desde cero en esta entrega, la R36S estándar y las fases 2 a 4 con sus jefes.
+Quedan pendientes la preparación completa desde cero en esta entrega, la R36S estándar y el resto de la campaña.
 
 ## Ayuda
 
